@@ -1,0 +1,1 @@
+create type entity.user_role AS ENUM ('USER', 'SUPER_USER', 'ADMIN', 'SUPER_ADMIN');
